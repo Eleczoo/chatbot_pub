@@ -1,0 +1,5 @@
+openai==2.3.0
+streamlit==1.50.0
+langchain-core==0.3.78
+azure-cosmos==4.9.0
+langchain-openai==0.3.35
